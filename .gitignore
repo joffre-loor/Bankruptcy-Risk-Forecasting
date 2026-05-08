@@ -1,0 +1,39 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local environment and logs
+.env
+*.log
+
+# Raw, processed, and generated data are reproducible/local-only.
+data/*.csv
+data/processed*/
+outputs*/
+models*/
+artifacts/
+
+# LaTeX/PDF build products are kept local.
+FINAL_REPORT*.tex
+REPORT_NOTES.md
+REFERENCES.md
+EXPERIMENT_LOG.md
+PROJECT_PLAN.md
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Local scratch space for files that should not be pushed.
+tmp/

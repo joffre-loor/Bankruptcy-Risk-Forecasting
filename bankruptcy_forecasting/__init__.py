@@ -1,0 +1,2 @@
+"""Bankruptcy forecasting pipeline package."""
+
